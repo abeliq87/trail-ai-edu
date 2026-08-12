@@ -1,0 +1,10 @@
+AI EDU SEKOLAH RENDAH - HTML TRIAL
+
+Versi ini untuk HTML/Chrome sahaja, BUKAN Android Studio.
+
+- 3 soalan bagi setiap subjek.
+- Maksimum 15 soalan jika semua 5 subjek dicuba.
+- Buka index.html dengan Google Chrome.
+- Untuk GitHub Pages, letakkan index.html di root repository.
+
+Fail utama: index.html
